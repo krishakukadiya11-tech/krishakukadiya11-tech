@@ -18,10 +18,15 @@ I'm a final-year BCA student passionate about Data Analytics. I enjoy learning n
 
 ### 🛠️ Skills & Technologies
 
-- Python (Beginner)
-- SQL (Beginner)
-- Power BI (Beginner)
-- CCC
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/CCC-Basic-blue?style=for-the-badge" />
+</p>
+
 
 ### 📂 Projects
 
