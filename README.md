@@ -37,8 +37,14 @@ I'm a final-year BCA student passionate about Data Analytics. I enjoy learning n
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishakukadiya11-tech&show_icons=true&theme=tokyonight)
 
 ### 🤝 Connect With Me
-
-- GitHub: [Krisha Kukadiya](https://github.com/krishakukadiya11-tech)
+<p align="left">
+  <a href="https://www.linkedin.com/in/krisha-kukadiya-584b96454/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/krishakukadiya11-tech">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
