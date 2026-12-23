@@ -28,9 +28,24 @@ I'm a final-year BCA student passionate about Data Analytics. I enjoy learning n
 </p>
 
 
-### 📂 Projects
+## 📂 My Projects
 
-- **Superstore Sales Analysis using Power BI**
+### 📊 Superstore Sales Analysis using Power BI
+
+- Created a sales analysis project using Power BI.
+- Explored business data through interactive visualizations.
+- Practiced data analysis and dashboard building.
+
+**Tools Used:** Power BI | Data Analysis
+
+---
+
+### 🚀 Currently Learning
+
+- Python for Data Analysis
+- SQL Queries
+- Power BI Dashboards
+
 
 ### 📊 GitHub Stats
 
