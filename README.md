@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Krisha Kukadiya
 
-<!--
-**krishakukadiya11-tech/krishakukadiya11-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BCA Final Year Student | 📊 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a final-year BCA student passionate about Data Analytics. I enjoy learning new technologies, working with data, and discovering meaningful insights.
+
+### 🌱 About Me
+
+- 🎓 Pursuing BCA (Final Year)
+- 📊 Currently Learning Data Analytics
+- 🐍 Learning Python
+- 🗄️ Learning SQL
+- 📈 Exploring Power BI
+- 💻 Basic Computer Knowledge (CCC)
+- 🎯 Aspiring to become a Data Analyst
+
+### 🛠️ Skills & Technologies
+
+- Python (Beginner)
+- SQL (Beginner)
+- Power BI (Beginner)
+- CCC
+
+### 📂 Projects
+
+- **Superstore Sales Analysis using Power BI**
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishakukadiya11-tech&show_icons=true&theme=tokyonight)
+
+### 🤝 Connect With Me
+
+- GitHub: [Krisha Kukadiya](https://github.com/krishakukadiya11-tech)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Keep Learning | Keep Growing | Keep Exploring* 🚀
